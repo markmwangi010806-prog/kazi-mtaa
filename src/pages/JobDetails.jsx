@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react'
 import { useParams, Link } from 'react-router-dom'
 import { doc, getDoc } from 'firebase/firestore'
-import { db } from '../firebase/config'
+import { db } from '../Firebase/config'
 import {
   MapPin,
   BriefcaseBusiness,

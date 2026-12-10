@@ -8,7 +8,7 @@ import {
   BriefcaseBusiness,
   LogOut,
 } from 'lucide-react'
-import { auth } from '../firebase/config'
+import { auth } from '../Firebase/config'
 
 function Navbar() {
   const [user, setUser] = useState(null)

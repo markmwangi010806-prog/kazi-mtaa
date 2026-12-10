@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { Search } from 'lucide-react'
 import { collection, onSnapshot } from 'firebase/firestore'
-import { db } from '../firebase/config'
+import { db } from '../Firebase/config'
 import JobCard from '../components/JobCard'
 
 const sampleJobs = [

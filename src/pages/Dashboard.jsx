@@ -18,7 +18,7 @@ import {
   Mail,
   User,
 } from "lucide-react";
-import { auth, db } from "../firebase/config";
+import { auth, db } from "../Firebase/config";
 
 function Dashboard() {
   const [user, setUser] = useState(null);

@@ -16,7 +16,7 @@ import {
   BriefcaseBusiness,
 } from 'lucide-react'
 import { collection, onSnapshot } from 'firebase/firestore'
-import { db } from '../firebase/config'
+import { db } from '../Firebase/config'
 
 const sampleServices = [
   {

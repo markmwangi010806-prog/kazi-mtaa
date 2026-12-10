@@ -10,7 +10,7 @@ import {
   ArrowLeft,
   Copy,
 } from "lucide-react";
-import { db } from "../firebase/config";
+import { db } from "../Firebase/config";
 
 const sampleServices = [
   {

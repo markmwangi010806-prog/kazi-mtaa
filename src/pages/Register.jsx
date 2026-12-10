@@ -2,7 +2,7 @@
 import { useState } from 'react'
 import { createUserWithEmailAndPassword, updateProfile } from 'firebase/auth'
 import { Link, useNavigate } from 'react-router-dom'
-import { auth } from '../firebase/config'
+import { auth } from '../Firebase/config'
 
 function Register() {
   const navigate = useNavigate()
