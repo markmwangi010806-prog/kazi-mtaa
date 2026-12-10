@@ -157,13 +157,9 @@ https://github.com/markmwangi010806-prog/kazi-mtaa
 
 ## Screenshots
 
-Screenshots of the application can be added here to demonstrate:
+### Homepage
 
-- Homepage.
-- Jobs listing.
-- Job application form.
-- User dashboard.
-- Services listing.
+![Kazi-Mtaa Homepage](kazi-mtaa-homepage.png)
 
 ## Author
 
