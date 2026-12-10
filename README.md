@@ -10,7 +10,7 @@ The application provides a simple interface for users to manage their activities
 
 ## Live Demo
 
-**Live Website:** [Insert your Netlify website URL here]
+**Live Website:** https://kazi-mtaa-rnkz.netlify.app
 
 ## Features
 
